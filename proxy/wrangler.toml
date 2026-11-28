@@ -1,0 +1,6 @@
+name = "campusly-proxy"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+# Set the encryption secret (any long random string) with:
+#   wrangler secret put SECRET

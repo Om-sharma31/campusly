@@ -1,0 +1,14 @@
+{
+  "name": "Campusly",
+  "short_name": "Campusly",
+  "description": "Schedule, attendance, calendar and grades for your college.",
+  "start_url": "./#/home",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#07141a",
+  "theme_color": "#07141a",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
