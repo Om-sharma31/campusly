@@ -64,20 +64,8 @@ section, then shows that section's timetable. It never needs their password.
 - You only fill in `adapter` — the login URL/field names and the pages to read. Find them by
   opening the portal on **your own account** in Chrome → F12 → **Network** tab.
 
-### ⚠️ Do this the right way
-- **Get permission.** Scraping a college portal without approval can break its terms of use,
-  and a student app that collects passwords looks like phishing if it's not clearly unofficial.
-  Best path: show the demo to the college's IT/ERP cell and ask for an official API or approval.
-  Many colleges say yes to a student app that takes load off their portal.
-- Keep the "Unofficial app" line on the login screen and use **your own name/logo**,
-  not the college's, unless they approve it.
-- Never log or store passwords. Never return a friend's attendance or marks.
-- Rate-limit: sync on open + pull-to-refresh is plenty; don't hammer the portal.
 
-## Reminders when the app is closed
-Class reminders currently fire while the app is open or backgrounded. For reminders with
-the app fully closed, either add Web Push (server sends a push 10 min before class) or wrap
-the PWA as an Android app with Capacitor/TWA and use local scheduled notifications.
+
 
 ## Project layout
 ```
